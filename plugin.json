@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gokhanturhan-api",
+  "version": "2.0.0",
+  "description": "Read-only MCP for Gökhan Turhan's site (journal, CV, products, links, publishing, pages) and estate APIs (catalog, health, status, Numetal fees, plaintext board, Ishtar public data, CURB offers). Hosted at https://api.gokhanturhan.com/mcp: no sign-in, no payments.",
+  "author": {
+    "name": "Gökhan Turhan",
+    "email": "contact@gokhan.vc",
+    "url": "https://gokhanturhan.com"
+  },
+  "homepage": "https://gokhanturhan.com/agents/#mcp",
+  "repository": "https://github.com/avalidurl/gokhanturhan-api-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "read-only",
+    "gokhanturhan",
+    "journal",
+    "cv",
+    "x402",
+    "ishtar",
+    "curb",
+    "numetal"
+  ]
+}
